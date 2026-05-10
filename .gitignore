@@ -1,0 +1,11 @@
+/target/
+node_modules/
+*.docx
+~$*
+.idea/
+.claude/
+*.iml
+.classpath
+.project
+.settings/
+fix-deep-syntax.js

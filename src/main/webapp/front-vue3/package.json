@@ -1,0 +1,27 @@
+{
+  "name": "front-vue3",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "axios": "^1.15.0",
+    "echarts": "^5.4.3",
+    "element-plus": "^2.13.7",
+    "js-md5": "^0.8.3",
+    "print-js": "^1.6.0",
+    "vue": "^3.4.35",
+    "vue-quill-editor": "^3.0.6",
+    "vue-router": "^4.6.4",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.1.2",
+    "vite": "^5.4.0"
+  }
+}
